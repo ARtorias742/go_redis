@@ -19,3 +19,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Initial release
 - Core functionality
 - Basic documentation
+
+## [1.0.0] — production baseline
+
+### Added
+- Production-grade baseline: CI, tests, docs, licensing, and containerization.
